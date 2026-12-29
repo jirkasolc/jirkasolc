@@ -5,6 +5,9 @@
   <img alt="AWS" src="https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge" />
   <img alt="TOGAF" src="https://img.shields.io/badge/-TOGAF-00843D?style=for-the-badge" />
   <img alt="ArchiMate" src="https://img.shields.io/badge/-ArchiMate-00843D?style=for-the-badge" />
+  <img alt="CISCO" src="https://img.shields.io/badge/-CISCO-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img alt="IPMA" src="https://img.shields.io/badge/-IPMA-003A70?style=for-the-badge" />
+  <img alt="ITIL" src="https://img.shields.io/badge/-ITIL-5B2D8E?style=for-the-badge" />
 </p>
 
 ---
