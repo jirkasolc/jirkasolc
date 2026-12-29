@@ -27,6 +27,7 @@ I connect business goals with technology and focus on data center to cloud migra
 - 🔭 **Currently working as:** Cloud Architect at Trustsoft
 - 🌱 **Currently learning:** AWS architecture, AI in enterprise context, DevOps (CI/CD, IaC), Git & GitHub
 - 🎓 **Education:** Ing. (MSc) in Information Technologies, University of Economics, Prague (VŠE)
+- 💼 **Career:** [full history on LinkedIn](https://www.linkedin.com/in/jirisolc/)
 
 ---
 
@@ -39,22 +40,6 @@ I connect business goals with technology and focus on data center to cloud migra
 | **Networking** | ![Cisco](https://img.shields.io/badge/-Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white) ![Meraki](https://img.shields.io/badge/-Meraki-67B346?style=flat-square) |
 | **Project Management** | ![IPMA](https://img.shields.io/badge/-IPMA-003A70?style=flat-square) |
 | **Learning** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white) ![CI/CD](https://img.shields.io/badge/-CI%2FCD-2088FF?style=flat-square) |
-
----
-
-### 💼 Career
-
-| Period | Role | Company |
-| :--- | :--- | :--- |
-| 12/2026 → | **Cloud Architect** | Trustsoft |
-| 09/2025 – 09/2026 | **Cloud & Platforms Team Leader** | ALEF NULA |
-| 04/2023 – 08/2025 | **Architecture Innovation Team Leader** | ALEF NULA |
-| 09/2018 – 03/2023 | **Enterprise / Solution Architect** | ALEF NULA |
-| 05/2015 – 07/2018 | **Infrastructure Delivery Manager** | ICZ a.s. |
-| 02/2012 – 04/2015 | **Collaboration Team Leader** | ICZ a.s. |
-| 12/2011 – 07/2014 | **Cisco Academy Instructor** | University of Economics, Prague |
-| 11/2008 – 01/2012 | **Systems Engineer / Consultant** | ICZ a.s. |
-| 07/2006 – 11/2008 | **Network Engineer** (part-time) | ICZ a.s. |
 
 ---
 
