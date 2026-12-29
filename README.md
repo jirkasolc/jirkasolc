@@ -58,7 +58,6 @@ I connect business goals with technology and focus on data center to cloud migra
 | **AWS Certified Solutions Architect – Associate** | Amazon Web Services | 🔗 [Verify](https://www.credly.com/badges/a23b9084-dfb5-450d-b54b-ddf403227e6e) |
 | **CCNA – Cisco Certified Network Associate** | Cisco | 🔗 [Verify](https://www.credly.com/badges/d2bbaf4e-12cd-4eff-bc14-b08107460e53) |
 | **CCNP Collaboration** | Cisco | 🔗 [Verify](https://www.credly.com/badges/f350c9c1-2b53-4e83-ba06-04ec7af6bb8c) |
-| **CMNA – Certified Meraki Networking Associate** | Cisco |  |
 | **Certified Project Manager, IPMA® Level C** | IPMA | 🔗 [Verify](https://www.credly.com/badges/145351ae-f2ef-4d88-8fad-d946a0cb4a0f) |
 | **Azure Fundamentals** | Microsoft | 🔗 [Verify](https://www.credly.com/badges/6095ec3c-a08a-4be7-be03-82f59f5fb512) |
 | **Microsoft 365 Certified: Fundamentals** | Microsoft | 🔗 [Verify](https://www.credly.com/badges/2e0e78c9-ef5d-4445-ab8a-80c53bec5d64) |
