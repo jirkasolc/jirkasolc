@@ -65,4 +65,3 @@ I connect business goals with technology and focus on data center to cloud migra
 
 ### 📬 Connect with me
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/jirisolc/)
-[![Website](https://img.shields.io/badge/-jirkasolc.github.io-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://jirkasolc.github.io/)
